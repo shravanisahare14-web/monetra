@@ -1,6 +1,6 @@
 # 🚀 Monetra — Premium AI-Powered Expense Tracker
 
-![Monetra Banner](./screenshots/Screenshot%202026-05-31%20205242.png)
+![Monetra Banner](./screenshots/localhost_5173_%20\(3\).png)
 
 Monetra is a futuristic full-stack fintech expense tracking platform built with React, Node.js, Express, and MongoDB.
 Designed with a premium dark fintech aesthetic, the platform helps users manage transactions, analyze spending patterns, monitor budgets, and visualize financial insights through an interactive analytics dashboard.
@@ -118,4 +118,3 @@ Build a full-stack expense tracker that ingests transactions (manual, CSV, bank-
 
 **Shravani Sahare**
 
----
